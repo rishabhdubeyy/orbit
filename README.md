@@ -14,7 +14,7 @@
 ---
 
 ## Installation
-
+https://github.com/rishabhdubeyy/orbit
 1. Make sure you have [Go](https://golang.org/dl/) installed (Go 1.20+ recommended).  
 2. Clone the repository:
 
